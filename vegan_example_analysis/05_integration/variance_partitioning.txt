@@ -1,0 +1,27 @@
+
+Partition of variance in RDA 
+
+Call: varpart(Y = varespec, X = ~N + P + K + Ca + Mg + S + Al + Fe + Mn
++ Zn + Mo, ~Baresoil + Humdepth + pH, data = varechem, transfo = "hel")
+Species transformation:  hellinger
+Explanatory tables:
+X1:  ~N + P + K + Ca + Mg + S + Al + Fe + Mn + Zn + Mo
+X2:  ~Baresoil + Humdepth + pH 
+
+No. of explanatory tables: 2 
+Total variation (SS): 8.3875 
+            Variance: 0.36467 
+No. of observations: 24 
+
+Partition table:
+                     Df R.squared Adj.R.squared Testable
+[a+c] = X1           11   0.58424       0.20312     TRUE
+[b+c] = X2            3   0.26599       0.15589     TRUE
+[a+b+c] = X1+X2      14   0.69955       0.23217     TRUE
+Individual fractions                                    
+[a] = X1|X2          11                 0.07628     TRUE
+[b] = X2|X1           3                 0.02905     TRUE
+[c]                   0                 0.12684    FALSE
+[d] = Residuals                         0.76783    FALSE
+---
+Use function 'rda' to test significance of fractions of interest

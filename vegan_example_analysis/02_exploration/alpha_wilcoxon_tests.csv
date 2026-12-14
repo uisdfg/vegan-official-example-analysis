@@ -1,0 +1,5 @@
+"Metric","Method","W","p_value","p_adjusted"
+"Observed","Wilcoxon rank sum test",91.5,0.0953210256223695,0.104634955401793
+"Shannon","Wilcoxon rank sum test",96,0.0537341927985371,0.104634955401793
+"Simpson","Wilcoxon rank sum test",93,0.0809393704581178,0.104634955401793
+"Pielou","Wilcoxon rank sum test",91,0.104634955401793,0.104634955401793

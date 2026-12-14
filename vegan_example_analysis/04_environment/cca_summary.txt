@@ -1,0 +1,37 @@
+
+Call:
+cca(formula = varespec ~ Al + P * (K + Baresoil), data = varechem) 
+
+Partitioning of scaled Chi-square:
+              Inertia Proportion
+Total           2.083      1.000
+Constrained     1.046      0.502
+Unconstrained   1.038      0.498
+
+Eigenvalues, and their contribution to the scaled Chi-square 
+
+Importance of components:
+                        CCA1   CCA2    CCA3   CCA4    CCA5    CCA6    CA1
+Eigenvalue            0.3756 0.2342 0.14067 0.1323 0.10675 0.05614 0.2758
+Proportion Explained  0.1803 0.1124 0.06753 0.0635 0.05124 0.02695 0.1324
+Cumulative Proportion 0.1803 0.2927 0.36026 0.4238 0.47501 0.50196 0.6343
+                          CA2     CA3     CA4     CA5     CA6     CA7     CA8
+Eigenvalue            0.15411 0.13536 0.11803 0.08887 0.05511 0.04919 0.03781
+Proportion Explained  0.07398 0.06498 0.05666 0.04266 0.02645 0.02361 0.01815
+Cumulative Proportion 0.70831 0.77329 0.82995 0.87261 0.89906 0.92268 0.94083
+                          CA9    CA10    CA11    CA12     CA13     CA14
+Eigenvalue            0.03572 0.02778 0.02124 0.01362 0.009282 0.005904
+Proportion Explained  0.01715 0.01333 0.01020 0.00654 0.004456 0.002834
+Cumulative Proportion 0.95797 0.97131 0.98151 0.98805 0.992501 0.995335
+                          CA15     CA16     CA17
+Eigenvalue            0.004566 0.003098 0.002054
+Proportion Explained  0.002192 0.001487 0.000986
+Cumulative Proportion 0.997527 0.999014 1.000000
+
+Accumulated constrained eigenvalues
+Importance of components:
+                        CCA1   CCA2   CCA3   CCA4   CCA5    CCA6
+Eigenvalue            0.3756 0.2342 0.1407 0.1323 0.1068 0.05614
+Proportion Explained  0.3592 0.2240 0.1345 0.1265 0.1021 0.05369
+Cumulative Proportion 0.3592 0.5832 0.7177 0.8442 0.9463 1.00000
+

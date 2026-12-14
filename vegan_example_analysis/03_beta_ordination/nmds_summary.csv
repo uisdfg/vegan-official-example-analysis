@@ -1,0 +1,5 @@
+"metric","value"
+"stress","0.18431958129648"
+"converged","1"
+"tries","20"
+"transform","sqrt + Wisconsin double standardization (metaMDS defaults)"

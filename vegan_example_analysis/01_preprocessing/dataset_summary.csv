@@ -1,0 +1,17 @@
+"metric","value"
+"samples",24
+"species",44
+"environment_variables",14
+"identical_sample_order",1
+"missing_values",0
+"negative_values",0
+"zeros",442
+"zero_percent",41.8560606060606
+"site_total_cover_min",64.11
+"site_total_cover_median",100.53
+"site_total_cover_max",125.61
+"species_total_cover_min",0.1
+"species_total_cover_median",5.83
+"species_total_cover_max",486.71
+"grazed_sites",16
+"ungrazed_sites",8

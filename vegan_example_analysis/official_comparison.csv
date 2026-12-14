@@ -1,0 +1,18 @@
+component,official_vegan_output,current_run_output,assessment
+varespec dimensions,24 samples x 44 species,24 samples x 44 species,exact
+varechem dimensions,24 samples x 14 variables,24 samples x 14 variables,exact
+official grazing groups,first 16 grazed and remaining 8 ungrazed,first 16 grazed and remaining 8 ungrazed,exact
+metaMDS stress,0.1843196,0.18431958,match to displayed precision
+betadisper mean distance grazed,0.3926,0.3926,exact
+betadisper mean distance ungrazed,0.2706,0.2706,exact
+betadisper ANOVA F,4.6156,4.6156,exact
+betadisper ANOVA p,0.04295,0.04295,exact
+betadisper permutation p,0.04,0.04,exact for the documented 99-permutation example
+betadisper Tukey difference,-0.1219422,-0.1219422,exact
+CCA total inertia,2.083,2.083,exact
+CCA constrained inertia,1.046,1.046,exact
+CCA constrained proportion,0.502,0.502,exact
+CCA constrained eigenvalues,"0.3756, 0.2342, 0.1407, 0.1323, 0.1068, 0.0561","0.3756, 0.2342, 0.1407, 0.1323, 0.1068, 0.0561",exact to shown precision
+envfit top six variables,"Al, Mn, Humdepth, Fe, Mg, Ca","Humdepth, Mn, Al, Fe, Mg, Ca",same six major variables; r2 values differ with stochastic NMDS/envfit solution
+adonis2 numeric parity,Official example uses dune/dune.env,"varespec with official grazing factor",API/interpretation parity only
+varpart numeric parity,Official example uses mite/mite.env/mite.pcnm,varespec/varechem extension,method parity only

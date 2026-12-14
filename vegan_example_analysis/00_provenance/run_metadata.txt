@@ -1,0 +1,5 @@
+vegan version: 2.7.8
+run time: 2026-12-14 19:14:30 CST
+built-in data: varespec, varechem
+official grouping example: first 16 sites grazed, remaining 8 ungrazed
+official CCA formula: varespec ~ Al + P * (K + Baresoil)
